@@ -189,6 +189,9 @@ rr-mcp has been told, since the canonical plan lives on a second workstation.
 
 ### The noise floor is EXACTLY ZERO, and that is a real result
 
+**Corrected 2 October 2026:** a later test found about 5 points of mean pixel difference between identical runs in
+another GPU state. See https://thevfxsupervisor.com/notes/pin-the-deliverable-not-the-recipe/
+
 Two independent executions, identical inputs, **separate ComfyUI processes with the execution cache
 cleared by a restart** (not a re-submit, which would only have measured the cache):
 

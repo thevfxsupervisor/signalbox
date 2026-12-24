@@ -104,9 +104,9 @@ way in rather than trusting the link it was handed.
 
 ## Measured, not assumed
 
-- **Bit-deterministic on one box.** Identical inputs produced byte-identical output across separate
-  runs 40 minutes apart, 4 of 4 replicate pairs. Differences between test arms are signal, not
-  run-to-run noise.
+- **Not reliably repeatable, even on one box.** An early test gave byte-identical output in 4 of 4 repeat
+  pairs. A later one gave identical output in one GPU state and about 5 points of mean pixel difference in
+  another. So 5 is the noise floor, and the approved file is the asset, not the settings.
 - **A sampler setting made negative prompts silently inert**, confirmed pixel-identical against the
   fix rather than assumed from the docs. Every fast recipe in this pipeline runs there, so every
   prompt is written as what IS in frame, never as an exclusion that would go unread.
